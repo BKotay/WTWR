@@ -1,0 +1,30 @@
+.item-modal {
+  position: fixed;
+  inset: 0;
+}
+
+.modal__content_type_image {
+  max-width: 498px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.modal__image {
+  display: block;
+  width: 100%;
+  max-height: 610px;
+  object-fit: cover;
+}
+
+.modal__footer {
+  padding: 20px 32px;
+}
+
+.modal__caption,
+.modal__weather {
+  margin: 0;
+}
+
+.modal__weather {
+  margin-top: 12px;
+}

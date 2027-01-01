@@ -1,0 +1,35 @@
+/* item-card {
+  display: block;
+} */
+
+.card {
+  width: 323px;
+  max-width: 100%;
+  position: relative;
+  display: flex;
+}
+
+.card__name {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 323 / 328;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 700px) {
+  .card {
+    width: 100%;
+  }
+}

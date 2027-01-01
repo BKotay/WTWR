@@ -1,0 +1,14 @@
+.cards__error {
+  color: #b42318;
+  margin: 16px 0;
+}
+
+.cards__list {
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: center; */
+  gap: 21px;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
