@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
-import { coordinates, APIkey } from "../../utils/constants.js";
+import { coordinates, apiKey } from "../../utils/constants.js";
 import { defaultClothingItems } from "../../utils/clothingItems.js";
 import Header from "../Header/Header.jsx";
 import Main from "../Main/Main.jsx";
@@ -36,7 +36,7 @@ function App() {
   };
 
   useEffect(() => {
-    getWeatherData(coordinates.latitude, coordinates.longitude, APIkey)
+    getWeatherData(coordinates.latitude, coordinates.longitude, apiKey)
       .then((data) => {
         if (data && data.weather && data.weather.length > 0) {
           setWeatherData(filterWeatherData(data));

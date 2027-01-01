@@ -175,4 +175,4 @@ export const coordinates = {
   longitude: -74.006,
 };
 
-export const APIkey = "ad30dae2add811c54a3b5a52c0904b60";
+export const apiKey = "ad30dae2add811c54a3b5a52c0904b60";

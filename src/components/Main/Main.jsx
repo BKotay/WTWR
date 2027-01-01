@@ -10,7 +10,7 @@ function Main({ weatherData, clothingItems, weatherError, handleCardClick }) {
         {weatherError && <p className="cards__error">{weatherError}</p>}
         <p className="cards__text">
           Today is {weatherData.temp.F}° F / You may want to wear:{" "}
-          {/* {weatherData.type} */}
+          {weatherData.type}
         </p>
         <ul className="cards__list">
           {clothingItems
